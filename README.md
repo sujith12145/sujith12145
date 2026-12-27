@@ -1,181 +1,148 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:6A00FF&height=220&section=header&text=Rachagulla%20Sujith&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=18"/>
+<img width="100%" alt="Rachagulla Sujith — AI and Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4338CA,100:0891B2&height=230&section=header&text=Rachagulla%20Sujith&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20%20%E2%80%A2%20%20Full%20Stack%20%20%E2%80%A2%20%20Cloud%20%26%20DevOps&descAlignY=58&descSize=17&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=AI+Developer;Full+Stack+Developer;Smart+Agriculture+Innovator;Hackathon+Builder;IoT+Engineer;Building+Future+with+AI+%E2%9A%A1" />
+<a href="https://github.com/sujith12145"><img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+intelligent+software;Turning+ideas+into+working+products;Exploring+AI+agents+and+cloud+engineering"/></a>
 
-<br/>
+**Computer Science Student · Developer · Problem Solver**
 
-<a href="https://github.com/sujith12145">
-<img src="https://img.shields.io/badge/GitHub-00F7FF?style=for-the-badge&logo=github&logoColor=000000"/>
-</a>
-<a href="https://sujith-portfolio-lemon.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=000000"/>
-</a>
-<a href="https://instagram.com/__sujith_14__">
-<img src="https://img.shields.io/badge/Instagram-00F7FF?style=for-the-badge&logo=instagram&logoColor=000000"/>
-</a>
-<a href="mailto:anso2020vja@gmail.com">
-<img src="https://img.shields.io/badge/Email-00F7FF?style=for-the-badge&logo=gmail&logoColor=000000"/>
-</a>
+Vijayawada, India
+
+<a href="https://sujith-portfolio-lemon.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="mailto:anso2020vja@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
+<a href="https://github.com/sujith12145?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://instagram.com/__sujith_14__"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F"/></a>
 
 </div>
 
-<br/>
+## 01 / About me
 
-## 🧠 About Me
+I'm a B.Tech Computer Science student interested in building intelligent applications that solve practical problems. My work explores machine learning, full-stack development and connected IoT systems, with a particular interest in agriculture and healthcare.
+
+I'm expanding my engineering skills into cloud infrastructure, automation and reliable software delivery.
 
 ```yaml
-name: Rachagulla Sujith
-role: AI Developer & Full Stack Builder
-location: Vijayawada, India
-education: B.Tech CSE
-interests:
-  - Artificial Intelligence
-  - Smart Agriculture
-  - Healthcare AI
-  - IoT Systems
-  - Full Stack Development
-  - SaaS Products
+developer: Rachagulla Sujith
+focus: AI / ML and Full Stack Development
+interests: [AI Agents, Computer Vision, IoT, SaaS]
+learning: [Cloud, DevOps, DevSecOps, MLOps]
+goal: Build useful, reliable and maintainable software
 ```
 
-<br/>
+## 02 / Technology stack
 
-## ⚔️ Tech Arsenal
+| Domain | Technologies |
+| :--- | :--- |
+| Programming | <img alt="Python, JavaScript, C" src="https://skillicons.dev/icons?i=py,js,c&theme=dark"/> |
+| AI & Machine Learning | <img alt="TensorFlow, OpenCV" src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark"/> |
+| Frontend | <img alt="React, HTML, CSS" src="https://skillicons.dev/icons?i=react,html,css&theme=dark"/> |
+| Backend & Database | <img alt="Flask, Node.js, MySQL" src="https://skillicons.dev/icons?i=flask,nodejs,mysql&theme=dark"/> |
+| Developer tools | <img alt="Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/> |
 
-<div align="center">
+### Currently exploring
 
-![Python](https://img.shields.io/badge/Python-00F7FF?style=for-the-badge&logo=python&logoColor=000000)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-00F7FF?style=for-the-badge&logo=tensorflow&logoColor=000000)
-![Flask](https://img.shields.io/badge/Flask-00F7FF?style=for-the-badge&logo=flask&logoColor=000000)
-![React](https://img.shields.io/badge/React-00F7FF?style=for-the-badge&logo=react&logoColor=000000)
-![Node.js](https://img.shields.io/badge/Node.js-00F7FF?style=for-the-badge&logo=node.js&logoColor=000000)
-![MySQL](https://img.shields.io/badge/MySQL-00F7FF?style=for-the-badge&logo=mysql&logoColor=000000)
-![JavaScript](https://img.shields.io/badge/JavaScript-00F7FF?style=for-the-badge&logo=javascript&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-00F7FF?style=for-the-badge&logo=html5&logoColor=000000)
-![CSS3](https://img.shields.io/badge/CSS3-00F7FF?style=for-the-badge&logo=css3&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-00F7FF?style=for-the-badge&logo=git&logoColor=000000)
-![GitHub](https://img.shields.io/badge/GitHub-00F7FF?style=for-the-badge&logo=github&logoColor=000000)
-![VS Code](https://img.shields.io/badge/VS_Code-00F7FF?style=for-the-badge&logo=visualstudiocode&logoColor=000000)
-![C](https://img.shields.io/badge/C-00F7FF?style=for-the-badge&logo=c&logoColor=000000)
+<img alt="Linux, AWS, Docker, Kubernetes, Jenkins, Terraform, Prometheus, Grafana" src="https://skillicons.dev/icons?i=linux,aws,docker,kubernetes,jenkins,terraform,prometheus,grafana&theme=dark&perline=8"/>
 
-</div>
+Learning infrastructure as code, CI/CD, container orchestration, observability and ML deployment.
 
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
+## 03 / Selected projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌱 Smart Agri AI
-AI-powered crop disease detection with hotspot mapping and irrigation prediction.
-<br/><sub>Python · TensorFlow · Flask</sub>
+Crop disease detection, hotspot mapping and irrigation prediction.
+
+`Python` `TensorFlow` `Flask`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🍱 SmartBite
 Food recognition and calorie estimation using MobileNet.
-<br/><sub>Python · TensorFlow · MobileNet</sub>
+
+`Python` `TensorFlow` `MobileNet`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td valign="top">
 
-### 👶 Bacha Baao
+### 🛡️ Bacha Baao
 IoT-based child safety monitoring and alert system.
-<br/><sub>IoT · Python · Real-time Alerts</sub>
+
+`IoT` `Python` `Real-time alerts`
 
 </td>
-<td width="50%">
+<td valign="top">
 
 ### 🩺 Early Malnutrition Detection
-AI healthcare prediction system for early risk identification.
-<br/><sub>Python · ML · Healthcare AI</sub>
+Machine learning for early identification of malnutrition risk.
+
+`Python` `Machine Learning`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td valign="top">
 
 ### 🤖 AI QA Agent
-AI-powered intelligent question-answering system.
-<br/><sub>Python · LLMs · AI Agents</sub>
+Intelligent question-answering application exploring LLMs and AI agents.
+
+`Python` `LLMs` `AI Agents`
 
 </td>
-<td width="50%">
+<td valign="top">
 
-### 📸 AI Attendance System
-Face recognition attendance automation.
-<br/><sub>Python · OpenCV · Computer Vision</sub>
+### 📷 AI Attendance System
+Face recognition-based attendance automation.
+
+`Python` `OpenCV` `Computer Vision`
 
 </td>
 </tr>
 </table>
 
-</div>
-
-<br/>
-
-## 🛠 Current Focus
-
-```python
-class RachagullaSujith:
-    def __init__(self):
-        self.learning = [
-            "Deep Learning",
-            "AI Agents",
-            "MERN Stack",
-            "TensorFlow",
-            "Cloud Computing"
-        ]
-        self.building = [
-            "Smart Agriculture AI",
-            "Healthcare AI",
-            "IoT Systems",
-            "AI SaaS Products"
-        ]
-
-    def future_goal(self):
-        return "Build impactful AI products for real-world problems 🚀"
-```
-
-<br/>
-
-## 🏆 Achievements
-
 <div align="center">
 
-🏆 **Hackathon Winner** &nbsp;·&nbsp; 🥇 **Project Expo 1st Place** &nbsp;·&nbsp; ⚡ **5× Hackathon Participant** &nbsp;·&nbsp; 🚀 **AI + IoT Project Builder**
+[Explore my repositories →](https://github.com/sujith12145?tab=repositories) · [Visit my portfolio →](https://sujith-portfolio-lemon.vercel.app/)
 
 </div>
 
-<br/>
+## 04 / Recognition
 
-## 📊 GitHub Stats
+| Achievement | Recognition |
+| :--- | :--- |
+| 🏆 Hackathon | Winner |
+| 🥇 Project Expo | First place |
+| ⚡ Hackathons | Five-time participant |
+
+## 05 / Engineering activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sujith12145&show_icons=true&theme=react&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=ffffff&border_color=00F7FF&hide_border=false"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujith12145&layout=compact&theme=react&bg_color=0D1117&title_color=00F7FF&text_color=ffffff&border_color=00F7FF&hide_border=false"/>
+<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=sujith12145&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=818CF8&hide_border=true"/>
+<img height="165" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujith12145&layout=compact&theme=transparent&title_color=38BDF8&hide_border=true"/>
 
-<br/>
+<img width="95%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=sujith12145&theme=github-dark-blue&hide_border=true&background=00000000&ring=38BDF8&fire=818CF8"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sujith12145&theme=react&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&border=00F7FF&hide_border=false"/>
+<img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sujith12145&bg_color=0D1117&color=94A3B8&line=38BDF8&point=818CF8&area=true&hide_border=true"/>
 
 </div>
 
-<br/>
+## 06 / Let's connect
+
+I'm interested in software engineering opportunities, AI projects and collaborations where I can learn, contribute and build meaningful products.
 
 <div align="center">
 
-### ⚡ "Code. Build. Innovate. Repeat." ⚡
+[**Portfolio**](https://sujith-portfolio-lemon.vercel.app/) · [**Email me**](mailto:anso2020vja@gmail.com) · [**GitHub**](https://github.com/sujith12145)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00FF,100:00F7FF&height=120&section=footer"/>
+<br/>
+
+*Build with curiosity. Engineer with purpose.*
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:4338CA,100:0F172A&height=110&section=footer"/>
 
 </div>
