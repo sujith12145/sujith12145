@@ -4,7 +4,7 @@
 
 ### Building intelligent applications. Learning to engineer reliable systems.
 
-[**Portfolio ↗**](https://sujith-portfolio-lemon.vercel.app/) &nbsp; / &nbsp; [**Repositories ↗**](https://github.com/sujith12145?tab=repositories) &nbsp; / &nbsp; [**Contact ↗**](mailto:anso2020vja@gmail.com)
+[**Portfolio ↗**](https://sujith-portfolio-lemon.vercel.app/) &nbsp; / &nbsp; [**Repositories ↗**](https://github.com/sujith12145?tab=repositories) &nbsp; / &nbsp; [**Contact ↗**](mailto:23hp1a05c3@gmail.com)
 
 </div>
 
@@ -58,6 +58,6 @@ GitHub's native contribution calendar below this README provides live activity w
 
 **Open to software engineering opportunities and technical collaborations.**
 
-[Portfolio](https://sujith-portfolio-lemon.vercel.app/) · [Email](mailto:anso2020vja@gmail.com) · [Instagram](https://instagram.com/__sujith_14__)
+[Portfolio](https://sujith-portfolio-lemon.vercel.app/) · [Email](mailto:23hp1a05c3@gmail.com) · [Instagram](https://instagram.com/__sujith_14__)
 
 </div>
