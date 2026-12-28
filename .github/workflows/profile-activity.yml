@@ -1,0 +1,36 @@
+name: Refresh profile activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths:
+      - 'scripts/refresh_profile_activity.py'
+      - '.github/workflows/profile-activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate the public activity SVG
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile_activity.py
+      - name: Commit updated activity
+        run: |
+          git add assets/profile-activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh public GitHub profile activity"
+          git push
